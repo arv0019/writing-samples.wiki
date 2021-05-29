@@ -1,0 +1,1 @@
+Welcome to the writing-samples wiki. Because many of my projects throughout the years are subject to restrictions regarding confidentiality and proprietary data, I created this repository to showcase my technical writing skills. See my resume for more information!
