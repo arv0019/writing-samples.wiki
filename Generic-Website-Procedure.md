@@ -1,4 +1,4 @@
-The following is an example of a generic procedure that a user might use to apply for a job.
+The following is an example of a generic procedure that a user might use to apply for a job on a website.
 
 # Applying for a Job at XYZ Industries  
 Thank you for your interest in a job at XYZ Industries. Use these steps to [find a job](#finding-a-job), [apply to a job](#Applying-to-a-Job), [view your profile](#Viewing-Your-Profile), [withdraw an application](#Withdrawing-an-Application), and [resubmit a withdrawn application](#Resubmitting-a-Withdrawn-Application).  
