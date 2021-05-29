@@ -1,7 +1,7 @@
 The following is an example of a generic procedure that a user might use to apply for a job.
 
 # Applying for a Job at XYZ Industries  
-Thank you for your interest in a job at XYZ Industries. Use the steps in this document to [find a job](#finding-a-job), [apply to a job](#Applying-to-a-Job), [view your profile](#Viewing-Your-Profile), [withdraw an application](#Withdrawing-an-Application), and [resubmit a withdrawn application](#Resubmitting-a-Withdrawn-Application).  
+Thank you for your interest in a job at XYZ Industries. Use these steps to [find a job](#finding-a-job), [apply to a job](#Applying-to-a-Job), [view your profile](#Viewing-Your-Profile), [withdraw an application](#Withdrawing-an-Application), and [resubmit a withdrawn application](#Resubmitting-a-Withdrawn-Application).  
 ## Finding a Job  
 To find a job, follow these steps:  
 1. Open a web browser (e.g., Microsoft Edge, Firefox, or Google Chrome) on your computer.  
