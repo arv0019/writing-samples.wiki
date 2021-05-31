@@ -1,6 +1,7 @@
 # Anthony Villa  
 Dallas, TX metro area  
-[LinkedIn](https://www.linkedin.com/in/arv0019/)
+[LinkedIn](https://www.linkedin.com/in/arv0019/)  
+[Email](mailto:arv0019@gmail.com)
 
 # Employment  
 **Senior Technical Writer, A. Miller Consulting Services, Inc. (MCS)**  
