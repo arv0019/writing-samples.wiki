@@ -3,7 +3,7 @@ The following is an example of a generic procedure that a user might use to appl
 # Applying for a Job at XYZ Industries  
 Thank you for your interest in a job at XYZ Industries. Use these steps to [find a job](#finding-a-job), [apply for a job](#Applying-for-a-Job), [view your profile](#Viewing-Your-Profile), [withdraw an application](#Withdrawing-an-Application), or [resubmit a withdrawn application](#Resubmitting-a-Withdrawn-Application). 
 ## Before Applying
-Before beginning the application process, ensure that you already have your resume and any supporting documents (e.g., a cover letter or writing sample) ready for upload.
+Before beginning the application process, ensure that you already have your resume and any supporting documents (e.g., a cover letter or writing sample) ready for upload.  
  _Note: Accepted file types include DOCX, PDF, images, and text files. MSG, PPT, and XLS file types are not accepted for resumes or supporting documentation._
 ## Finding a Job  
 To find a job, follow these steps:  
