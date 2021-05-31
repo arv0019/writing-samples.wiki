@@ -1,4 +1,8 @@
 The following is an example of a generic procedure that a user might use to apply for a job on a website.
+Audience: The audience is someone applying for a job at XYZ Industries. We do not know their skill level.
+Purpose: Our purpose is to guide a user through the possible scenarios they may encounter while trying to apply for a job with XYZ Industries. We want to make a positive first impression to prospective employees and minimize calls asking for help with this process.
+Use: A user will use this to find a job, apply for a job, view their profile, withdraw an application, or resubmit a withdrawn application.
+Other tools we can use: We may consider screenshots or a short video.
 
 # Applying for a Job at XYZ Industries  
 Thank you for your interest in a job at XYZ Industries. Use these steps to [find a job](#finding-a-job), [apply for a job](#Applying-for-a-Job), [view your profile](#Viewing-Your-Profile), [withdraw an application](#Withdrawing-an-Application), or [resubmit a withdrawn application](#Resubmitting-a-Withdrawn-Application). 
