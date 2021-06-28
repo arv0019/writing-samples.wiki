@@ -1,0 +1,1 @@
+As a simple writing exercise, I was asked to provide a document that could be used to plan a party. I wrote it in Google Docs and the PDF is available [here](https://github.com/arv0019/arv0019.github.io/blob/main/AV_Party_WritingSample.pdf).
