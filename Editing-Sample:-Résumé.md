@@ -1,0 +1,1 @@
+I provide résumé feedback to friends and colleagues. [Click here](https://github.com/arv0019/writing-samples/blob/main/Sample%20Edited%20Resume%201.docx?raw=true) to download an edited résumé in Microsoft Word format.
